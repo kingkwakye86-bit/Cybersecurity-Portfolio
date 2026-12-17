@@ -335,8 +335,6 @@ The repository is organized to support technical review and reproducibility.
 
 ![DDoS Detection ROC Curve](images/roc_curve.png)
 
-*Images will display when the corresponding files are uploaded to the images directory.*
-
 ---
 
 ## 💡 11. Skills Demonstrated
