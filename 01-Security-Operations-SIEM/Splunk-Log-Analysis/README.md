@@ -189,30 +189,6 @@ The project demonstrated three machine learning applications within the Splunk e
 
 ---
 
-## 📸 Lab Evidence & Screenshots
-
-The following screenshots can be used to document the project implementation and evaluation.
-
-### Screenshot 1: Splunk Enterprise Environment
-*Splunk Enterprise interface and Machine Learning Toolkit setup.*
-
-### Screenshot 2: Malware Classification Results
-*Random Forest classification results for malware-associated network traffic.*
-
-### Screenshot 3: Remote-Access Regression Analysis
-*Linear Regression predictions and model evaluation metrics.*
-
-### Screenshot 4: CIC IDS 2017 Dataset Preparation
-*Network traffic preprocessing and feature selection.*
-
-### Screenshot 5: DDoS Detection Confusion Matrix
-*Random Forest classification results showing benign and DDoS traffic detection.*
-
-### Screenshot 6: DDoS Model Performance
-*Accuracy, precision, recall, and F1-score evaluation.*
-
----
-
 ## 🔐 Security Analysis
 
 The project demonstrates how machine learning can complement traditional SIEM capabilities by identifying patterns in security datasets.
