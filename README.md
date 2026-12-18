@@ -13,5 +13,5 @@ Welcome to my hands-on cybersecurity portfolio. This repository documents practi
 | **[05 - Malware Analysis](./05-Malware-Analysis)** | Dynamic Analysis, Process Monitor, Sandbox Triage | ⚪ Planned |
 | **[06 - Incident Response & Forensics](./06-Incident-Response-Forensics)** | Log Investigation, Digital Forensics, Incident Reports | ⚪ Planned |
 | **[07 - Cloud Security](./07-Cloud-Security)** | AWS/Azure Security, IAM Policies, Cloud Monitoring | 🟡 In Progress |
-| **[08 - Python Automation](./08-Python-Automation)** | Log Parsing, File Automation, Threat Detection Scripts | ⚪ Planned |
+| **[08 - Python Automation](./08-Python-Automation)** | Log Parsing, File Automation, Threat Detection Scripts | 🟡 In Progress |
 | **[09 - GRC, Risk & Compliance](./09-GRC-Risk-Compliance)** | NIST CSF, CIS Benchmarks, Privacy & Audit Reports | 🟡 In Progress |
