@@ -8,17 +8,17 @@ My projects focus on building operational skills: analyzing logs and packets, im
 
 ## 📂 Portfolio Directory
 
-| Domain | Focus Areas & Practical Work | Portfolio Status |
-|---|---|---|
-| **[01 - Security Operations & SIEM](01-Security-Operations-SIEM/)** | Splunk monitoring, alert triage, incident investigation, log correlation | 🟢 Labs documented |
-| **[02 - Network Security](02-Network-Security/)** | OPNsense/Suricata IDS/IPS, Wireshark, packet capture, AI-driven DDoS and intrusion detection, Isolation Forest network anomaly detection | 🟢 Labs documented |
-| **[03 - Vulnerability Assessment & Hardening](03-Vulnerability-Assessment-Hardening/)** | Vulnerability scanning, CVE/CVSS triage, Microsoft IIS 10 CIS Benchmark review, risk scoring | 🟢 Labs documented |
-| **[04 - Web Application Security](04-Web-Application-Security/)** | OWASP Top 10, web application assessment, SQL injection and XSS security testing | 🟡 Portfolio documentation being organized |
-| **[05 - Malware Analysis](05-Malware-Analysis/)** | Dynamic analysis, process monitoring, sandbox investigation | 🟡 In progress |
-| **[06 - Incident Response & Forensics](06-Incident-Response-Forensics/)** | Sleuth Kit/Autopsy, forensic image analysis, email header recovery, Windows Recycle Bin and artifact analysis | 🟢 Labs documented |
-| **[07 - Cloud Security](07-Cloud-Security/)** | AWS vs. GCP control comparison, AWS CloudTrail/EventBridge/SNS monitoring, IAM, KMS, WAF | 🟢 Labs documented |
-| **[08 - Python Security Automation](08-Python-Security-Automation/)** | Log parsing, file integrity checks, IOC scripts, network packet inspection, threat detection workflows | 🟢 Labs documented |
-| **[09 - GRC, Risk & Compliance](09-GRC-Risk-Compliance/)** | NIST CSF, CIS Benchmarks, privacy assessments, risk registers, security audits | 🟡 Portfolio documentation being organized |
+| Domain | Focus Areas | Status |
+| :--- | :--- | :--- |
+| **[01 - Security Operations & SIEM](./01-Security-Operations-SIEM)** | Splunk Log Analysis, Alert Triage, Incident Investigation | 🟢 Active |
+| **[02 - Network Security](./02-Network-Security)** | Nmap Scanning, Wireshark Traffic Analysis, Firewall Rules | 🟢 Active |
+| **[03 - Vulnerability Assessment](./03-Vulnerability-Assessment)** | Vulnerability Scanning, System Hardening, Risk Scoring | ⚪ Planned |
+| **[04 - Web Application Security](./04-Web-Application-Security)** | OWASP Top 10, SQLi, XSS, BeEF Framework | ⚪ Planned |
+| **[05 - Malware Analysis](./05-Malware-Analysis)** | Dynamic Analysis, Process Monitor, Sandbox Triage | 🟡 In Progress |
+| **[06 - Incident Response & Forensics](./06-Incident-Response-Forensics)** | Log Investigation, Digital Forensics, Incident Reports | 🟡 In Progress |
+| **[07 - Cloud Security](./07-Cloud-Security)** | AWS/Azure Security, IAM Policies, Cloud Monitoring | 🟡 In Progress |
+| **[08 - Python Automation](./08-Python-Automation)** | Log Parsing, File Automation, Threat Detection Scripts | 🟡 In Progress |
+| **[09 - GRC, Risk & Compliance](./09-GRC-Risk-Compliance)** | NIST CSF, CIS Benchmarks, Privacy & Audit Reports | 🟡 In Progress |
 
 > **Link setup:** Relative links assume the folder names shown in the links above. If your GitHub folders use different names (for example, earlier plans placed Cloud Security under `03-Cloud-Security/`), adjust the link targets to match your published repository. Planned domains will become accessible after their folders are created.
 
