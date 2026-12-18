@@ -20,8 +20,6 @@ My projects focus on building operational skills: analyzing logs and packets, im
 | **[08 - Python Automation](./08-Python-Automation)** | Log Parsing, File Automation, Threat Detection Scripts | 🟡 In Progress |
 | **[09 - GRC, Risk & Compliance](./09-GRC-Risk-Compliance)** | NIST CSF, CIS Benchmarks, Privacy & Audit Reports | 🟡 In Progress |
 
-> **Link setup:** Relative links assume the folder names shown in the links above. If your GitHub folders use different names (for example, earlier plans placed Cloud Security under `03-Cloud-Security/`), adjust the link targets to match your published repository. Planned domains will become accessible after their folders are created.
-
 > **Status key:** 🟢 Labs documented = project summaries or README material prepared; 🟡 In progress = portfolio content still being assembled. These statuses do not assert that every linked lab or artifact is published yet.
 
 ## 🌟 Featured Hands-On Projects
