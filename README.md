@@ -2,7 +2,7 @@
 
 **Kingsley | Aspiring SOC Analyst • Security Analyst • Entry-Level Cybersecurity Professional**
 
-Welcome to my hands-on cybersecurity portfolio. This repository documents practical security labs and technical investigations spanning **Security Operations (SOC), Network Security, Cloud Security, Digital Forensics, Vulnerability Management, Python Automation, and Governance, Risk & Compliance (GRC)**.
+Welcome to my hands-on cybersecurity portfolio. This repository documents practical security labs and technical investigations done whiles studying at Humber College, spanning from **Security Operations (SOC), Network Security, Cloud Security, Digital Forensics, Vulnerability Management, Python Automation, and Governance, Risk & Compliance (GRC)**.
 
 My projects focus on building operational skills: analyzing logs and packets, implementing security controls, investigating artifacts, automating repeatable tasks, and translating technical findings into actionable security recommendations.
 
