@@ -1,8 +1,10 @@
 # 🛡️ Cybersecurity Lab Portfolio
 
-**Kingsley | Aspiring SOC Analyst • Security Analyst • Entry-Level Cybersecurity Professional**
+**Kingsley Kwakye | SOC Analyst • Security Analyst • Entry-Level Cybersecurity Professional**
+Scarborough / Toronto, Ontario, Canada · 
+[LinkedIn](https://www.linkedin.com/in/kingsleykwakye) · kingkwakye86@gmail.com
 
-Welcome to my hands-on cybersecurity portfolio. This repository documents practical security labs and technical investigations done whiles studying at Humber College, spanning from **Security Operations (SOC), Network Security, Cloud Security, Digital Forensics, Vulnerability Management, Python Automation, and Governance, Risk & Compliance (GRC)**.
+Hands-on cybersecurity portfolio from Humber Polytechnic's Graduate Certificate in Cybersecurity and Artificial Intelligence (2026), covering **Security Operations (SOC), Network Security, Cloud Security, Digital Forensics, Vulnerability Management, Python Automation, and GRC**.
 
 My projects focus on building operational skills: analyzing logs and packets, implementing security controls, investigating artifacts, automating repeatable tasks, and translating technical findings into actionable security recommendations.
 
