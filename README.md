@@ -20,7 +20,7 @@ My projects focus on building operational skills: analyzing logs and packets, im
 | **[06 - Incident Response & Forensics](./06-Incident-Response-Forensics)** | Log Investigation, Digital Forensics, Incident Reports | 🟡 In Progress |
 | **[07 - Cloud Security](./07-Cloud-Security)** | AWS/Azure Security, IAM Policies, Cloud Monitoring | 🟡 In Progress |
 | **[08 - Python Automation](./08-Python-Automation)** | Log Parsing, File Automation, Threat Detection Scripts | 🟡 In Progress |
-| **[09 - GRC, Risk & Compliance](./09-GRC-Risk-Compliance)** | NIST CSF, CIS Benchmarks, Privacy & Audit Reports | 🟡 In Progress |
+| **[09 - GRC, Risk & Compliance](./09-GRC-Risk-Compliance)** | NIST CSF, CIS Benchmarks, Privacy & Audit Reports | 🟢 Active |
 
 > **Status key:** 🟢 Labs documented = project summaries or README material prepared; 🟡 In progress = portfolio content still being assembled. These statuses do not assert that every linked lab or artifact is published yet.
 
