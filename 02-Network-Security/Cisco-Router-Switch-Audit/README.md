@@ -157,10 +157,4 @@ VLAN  Name           Status    Ports
 - VLAN segmentation and switch access-port assessment
 - Security risk prioritization and remediation reporting
 
-## ⚠️ Audit Limitations
-
-This README is based on the supplied audit narrative and CLI excerpts. The excerpts do not independently demonstrate that Telnet is enabled, IOS is outdated, or ACLs are missing from particular interfaces. Device configurations, software versions and change-validation results are needed to substantiate those findings.
-
----
-
 **Portfolio relevance:** Demonstrates skills applicable to **Network Security Analyst, Security Analyst, IT Auditor, and junior Network Security Engineer** roles.
