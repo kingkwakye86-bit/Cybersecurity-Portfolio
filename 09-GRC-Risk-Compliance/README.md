@@ -20,7 +20,7 @@ The portfolio connects organizational governance and risk management with practi
 
 ## 🌟 Featured GRC Implementation: ShipFastRec
 
-The new **Enterprise GRC Implementation** project develops a governance operating model for a hypothetical international logistics environment across Canada, the United States, and the European Union.
+The **Enterprise GRC Implementation** project develops a governance operating model for a hypothetical international logistics environment across Canada, the United States, and the European Union.
 
 **Highlights:**
 
@@ -100,7 +100,7 @@ These projects demonstrate skills applicable to **GRC Analyst, IT Auditor, Cyber
 
 **Portfolio focus:** Connecting organizational governance, regulatory obligations, security control assessment, and technical evidence to actionable risk management recommendations.
 
-> **Evidence note:** Projects document educational analysis, proposed governance arrangements, and reported audit findings. They do not establish independent certification or confirmed legal compliance.
+> **Evidence note:** Projects document educational analysis, proposed governance arrangements, and reported audit findings.
 
 ---
 
