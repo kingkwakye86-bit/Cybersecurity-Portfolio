@@ -12,7 +12,7 @@ My projects focus on building operational skills: analyzing logs and packets, im
 | :--- | :--- | :--- |
 | **[01 - Security Operations & SIEM](./01-Security-Operations-SIEM)** | Splunk Log Analysis, Alert Triage, Incident Investigation | 🟢 Active |
 | **[02 - Network Security](./02-Network-Security)** | Nmap Scanning, Wireshark Traffic Analysis, Firewall Rules | 🟢 Active |
-| **[03 - Vulnerability Assessment](./03-Vulnerability-Assessment)** | Vulnerability Scanning, System Hardening, Risk Scoring | ⚪ Planned |
+| **[03 - Vulnerability Assessment](./03-Vulnerability-Assessment)** | Vulnerability Scanning, System Hardening, Risk Scoring | 🟡 In Progress |
 | **[04 - Web Application Security](./04-Web-Application-Security)** | OWASP Top 10, SQLi, XSS, BeEF Framework | ⚪ Planned |
 | **[05 - Malware Analysis](./05-Malware-Analysis)** | Dynamic Analysis, Process Monitor, Sandbox Triage | ⚪ Planned |
 | **[06 - Incident Response & Forensics](./06-Incident-Response-Forensics)** | Log Investigation, Digital Forensics, Incident Reports | 🟡 In Progress |
