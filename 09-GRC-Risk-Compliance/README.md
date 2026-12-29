@@ -102,8 +102,6 @@ These projects demonstrate skills applicable to **GRC Analyst, IT Auditor, Cyber
 
 > **Evidence note:** Projects document educational analysis, proposed governance arrangements, and reported audit findings. They do not establish independent certification or confirmed legal compliance.
 
-> **GitHub link note:** The new enterprise GRC project is assigned its own suggested folder, `ShipFastRec-Enterprise-GRC-Implementation/`. Its link will work after the project README is placed there. The other four links preserve your previously specified folder names.
-
 ---
 
 *Explore the linked projects for governance designs, risk assessments, audit evidence, control mappings, and remediation plans.*
