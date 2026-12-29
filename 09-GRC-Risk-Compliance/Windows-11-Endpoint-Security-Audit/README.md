@@ -223,4 +223,4 @@ This project demonstrates endpoint security and configuration assessment skills 
 
 > **Evidence note:** This README is based on the supplied audit narrative and reported command outputs. It is not a formal certification of Windows 11 baseline compliance. Preserve and redact original command output and screenshots before publishing.
 
-**Evidence source:** Screenshots extracted from the user-provided *Lab6-Report_kingsley_N01663839.pdf*. Images were not altered or recreated.
+**Evidence source:** Screenshots extracted from the user-provided *Lab-Report*. Images were not altered or recreated.
