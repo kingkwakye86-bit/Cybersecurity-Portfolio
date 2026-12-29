@@ -60,14 +60,8 @@ My projects focus on building operational skills: analyzing logs and packets, im
 | **Programming & ML** | Python, Pandas, NumPy, scikit-learn, Random Forest, Isolation Forest, SPNs |
 | **Vulnerability & GRC** | CVSS v3.1, CIS Benchmarks, OWASP Top 10, NIST CSF, risk assessment |
 
-## 🎯 Portfolio Objective
-
-I am pursuing **SOC Analyst, Security Analyst, and other entry-level cybersecurity opportunities**. This portfolio is intended to demonstrate hands-on experience, analytical thinking, troubleshooting ability, security documentation and a commitment to continuous learning.
-
-## 📌 How to Explore
-
-Browse the numbered domain folders to review individual lab READMEs, findings and supporting artifacts. Each project summary explains its purpose, tools, methodology, results and lessons learned. Reported ML metrics and detection outcomes are specific to their respective lab evaluations.
+## 🎯 Objective
+Pursuing **SOC Analyst, Security Analyst, and entry-level cybersecurity** opportunities in the GTA / remote Canada — in-person, hybrid, rotating shifts and on-call. Certifications: Google Cybersecurity Professional Certificate, Cisco Ethical Hacker, AWS Academy Cloud Security Foundations.
 
 ---
-
-**Responsible-use note:** Scanning, security testing, traffic simulation and forensic examination described here were performed for educational purposes and should only be reproduced in authorized environments. Sensitive credentials and private evidence should not be published.
+**Responsible-use note:** Scanning, security testing, traffic simulation and forensic examination were performed for educational purposes in authorized lab environments only. Sensitive credentials and private evidence are not published.
