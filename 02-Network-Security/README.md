@@ -91,10 +91,6 @@ These projects demonstrate skills applicable to **SOC Analyst, Security Analyst,
 
 **Portfolio focus:** Network defense configuration, security control assessment, packet and flow analysis, machine learning evaluation, and evidence-based security reporting.
 
-> **Evaluation note:** Reported model metrics come from individual lab evaluations and are not guarantees of performance on new traffic. The IoT models' failure to detect anomalies is documented explicitly. Suricata configuration and observed traffic do not independently confirm successful traffic blocking.
-
-> **GitHub navigation:** All six project names link to relative subfolders. Ensure the corresponding directories and project READMEs exist with the exact names shown.
-
 ---
 
 *Explore the individual project READMEs for implementation details, evidence, results, and lessons learned.*
