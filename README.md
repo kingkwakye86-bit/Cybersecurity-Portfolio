@@ -1,67 +1,82 @@
-# 🛡️ Cybersecurity Lab Portfolio
+# Defensive Security Intro: Investigating a Brute-Force Attack
 
-**Kingsley Kwakye | SOC Analyst • Security Analyst • Entry-Level Cybersecurity Professional**
-Scarborough / Toronto, Ontario, Canada · 
-[LinkedIn](https://www.linkedin.com/in/kingsleykwakye) · kingkwakye86@gmail.com
+**Platform:** TryHackMe (FakeBank SOC simulator)  
+**Role:** SOC analyst  
+**Completed:** December 2026
 
-Hands-on cybersecurity portfolio from Humber Polytechnic's Graduate Certificate in Cybersecurity and Artificial Intelligence (2026), covering **Security Operations (SOC), Network Security, Cloud Security, Digital Forensics, Vulnerability Management, Python Automation, and GRC**.
+## Summary
 
-My projects focus on building operational skills: analyzing logs and packets, implementing security controls, investigating artifacts, automating repeatable tasks, and translating technical findings into actionable security recommendations.
+In this guided, simulated lab, I responded to a critical alert for repeated failed logins against one account. I identified the target and attacker, locked the account, researched the threat group, logged the incident and completed an incident report.
 
-## 📂 Portfolio Directory
+## Skills practised
 
-| Domain | Focus Areas | Status |
-| :--- | :--- | :--- |
-| **[01 - Security Operations & SIEM](./01-Security-Operations-SIEM)** | Splunk Log Analysis, Alert Triage, Incident Investigation | 🟢 Active |
-| **[02 - Network Security](./02-Network-Security)** | Nmap Scanning, Wireshark Traffic Analysis, Firewall Rules | 🟢 Active |
-| **[03 - Vulnerability Assessment](./03-Vulnerability-Assessment)** | Vulnerability Scanning, System Hardening, Risk Scoring | 🟡 In Progress |
-| **[04 - Web Application Security](./04-Web-Application-Security)** | OWASP Top 10, SQLi, XSS, BeEF Framework | ⚪ Planned |
-| **[05 - Malware Analysis](./05-Malware-Analysis)** | Dynamic Analysis, Process Monitor, Sandbox Triage | ⚪ Planned |
-| **[06 - Incident Response & Forensics](./06-Incident-Response-Forensics)** | Log Investigation, Digital Forensics, Incident Reports | 🟡 In Progress |
-| **[07 - Cloud Security](./07-Cloud-Security)** | AWS/Azure Security, IAM Policies, Cloud Monitoring | 🟡 In Progress |
-| **[08 - Python Automation](./08-Python-Automation)** | Log Parsing, File Automation, Threat Detection Scripts | 🟡 In Progress |
-| **[09 - GRC, Risk & Compliance](./09-GRC-Risk-Compliance)** | NIST CSF, CIS Benchmarks, Privacy & Audit Reports | 🟢 Active |
+- Alert triage
+- Account containment
+- Threat intelligence lookup
+- Mapping attacker behaviour to MITRE ATT&CK
+- Incident documentation
 
-> **Status key:** 🟢 Labs documented = project summaries or README material prepared; 🟡 In progress = portfolio content still being assembled. These statuses do not assert that every linked lab or artifact is published yet.
+## Investigation
 
-## 🌟 Featured Hands-On Projects
+### 1. Triaging the alert
 
-### 🛡️ Security Operations & Detection
-- **Splunk SIEM labs:** Log investigation, monitoring, and security event analysis.
-- **AWS EC2 Security Group monitoring:** CloudTrail event capture, EventBridge filtering and input transformation, SNS alert delivery.
+I opened the critical alert, **Suspicious login attempts**, and reviewed its details and log evidence.
 
-### 🌐 Network Defense & Machine Learning
-- **OPNsense & Suricata:** Segmented dual-LAN firewall architecture, HTTP/HTTPS rule validation, packet inspection, and controlled SYN traffic testing.
-- **AI DDoS Detection:** Random Forest and Scapy workflow using CICDDoS2019; reported analysis of 3.59M+ flows and ROC-AUC of 1.000 in the lab evaluation.
-- **SPN Intrusion Detection:** Probabilistic anomaly detection with a custom Sum-Product Network; reported 98.20% accuracy on held-out DDoS flows.
-- **Custom Network Sensor:** Python packet capture, NTLFlowLyzer feature extraction and an Isolation Forest prototype evaluated on six lab flows; reported 50.00% label agreement.
-
-### ☁️ Cloud Security
-- **AWS vs. Google Cloud:** Comparative analysis of key management, storage encryption, IAM, WAF/edge protection, governance and logging.
-- **AWS Security Alerting:** Event-driven detection for selected EC2 Security Group modifications using CloudTrail, EventBridge and SNS.
-
-### 🔬 Digital Forensics & Incident Response
-- **Forensic Disk Imaging:** Evidence image conversion, MD5 checksum documentation, file-system inspection and file-signature sorting.
-- **Email & USB Artifact Analysis:** OSForensics email indexing, header review, and Autopsy keyword triage.
-- **Windows Artifact Forensics:** NTFS boot sector interpretation, magic-number validation, timestamp analysis, Recycle Bin `$I`/`$R` artifacts, and credential exposure review.
-
-### 🐍 Automation & Vulnerability Management
-- **Python automation:** Security logs, file hashing, IOC processing and network monitoring.
-- **Vulnerability assessment:** Scanning, security baseline auditing, CVSS risk prioritization and remediation verification.
-
-## 🧰 Skills & Tools
-
-| Area | Technologies / Methods |
+| Indicator | Value |
 |---|---|
-| **SIEM & SOC** | Splunk, log triage, incident investigation |
-| **Network Security** | OPNsense, Suricata, Wireshark, Nmap, tcpdump, Scapy |
-| **Cloud Security** | AWS CloudTrail, EventBridge, SNS, IAM, KMS; Google Cloud IAM, Cloud KMS, Cloud Armor |
-| **Forensics** | Autopsy, The Sleuth Kit, OSForensics, ProDiscover, Hex Workshop |
-| **Programming & ML** | Python, Pandas, NumPy, scikit-learn, Random Forest, Isolation Forest, SPNs |
-| **Vulnerability & GRC** | CVSS v3.1, CIS Benchmarks, OWASP Top 10, NIST CSF, risk assessment |
+| Targeted account | `dave.saunders` |
+| Targeted page | `/login` |
+| Source IP | `32.122.195.63` |
+| Failed login events | 214 |
+| Attacker | ShadowFigures |
 
-## 🎯 Objective
-Pursuing **SOC Analyst, Security Analyst, and entry-level cybersecurity** opportunities in the GTA / remote Canada — in-person, hybrid, rotating shifts and on-call. Certifications: Google Cybersecurity Professional Certificate, Cisco Ethical Hacker, AWS Academy Cloud Security Foundations.
+The repeated failures against a single account, all from one source IP, matched a brute-force pattern.
+
+![Critical alert with log evidence](images/01-alert.png)
+
+### 2. Containing the attack
+
+I locked `dave.saunders`, which prevents sign-in even with the correct password.
+
+![Account under attack](images/02-lock-account.png)
+
+### 3. Researching the threat group
+
+FakeBank's threat intelligence database describes ShadowFigures as an active, critical threat that steals login credentials. I added this incident to the group's record.
+
+![Threat group profile](images/03-threat-intel.png)
+
+The profile listed these techniques. Only password guessing relates directly to the pattern in this alert; the others describe the group's wider behaviour.
+
+| ATT&CK ID | Lab description |
+|---|---|
+| T1110.001 | Password guessing |
+| T1110.004 | Credential stuffing |
+| T1078 | Using valid accounts |
+| T1133 | Attacking login portals (ATT&CK name: External Remote Services) |
+| T1090 | Hiding behind proxies |
+
+![Techniques listed for ShadowFigures](images/04-techniques.png)
+
+### 4. Reporting the incident
+
+I completed and submitted the incident report. It records the attack type, threat group, source IP, targeted page and account, and notes that the account was locked and the IP blocked at the firewall.
+
+![Completed incident report](images/05-incident-report.png)
+
+## Recommended follow-up
+
+These are suggestions beyond the lab tasks; I did not carry them out.
+
+- Check for any successful logins from the source IP, including against other accounts.
+- Reset the targeted account's password before unlocking it.
+- Require multi-factor authentication.
+- Add rate limiting to `/login`.
+
+## What I learned
+
+A response involves more than spotting an alert: the analyst also contains the threat, adds context through threat intelligence and records what happened so others can act on it.
 
 ---
-**Responsible-use note:** Scanning, security testing, traffic simulation and forensic examination were performed for educational purposes in authorized lab environments only. Sensitive credentials and private evidence are not published.
+
+*All accounts, IP addresses and events come from a training simulation. Challenge flags are intentionally omitted.*
