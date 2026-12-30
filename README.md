@@ -4,7 +4,7 @@
 
 Welcome to my hands-on cybersecurity lab and project portfolio. This repository documents defensive investigations, technical implementations, infrastructure audits, security automation, and governance analysis. Projects reference **NIST CSF 2.0, NIST SP 800-53, MITRE ATT&CK, CIS Benchmarks, ISO/IEC 27001, and COBIT 2019** where relevant.
 
-> **Responsible disclosure:** This portfolio is intended for public review. Labs use authorized training or isolated environments. Review screenshots, logs, IP addresses, hostnames, student identifiers, and credentials for sensitive information before publication.
+> **Responsible disclosure:** This portfolio is intended for public review. Labs use authorized training or isolated environments. 
 
 ## 📂 Portfolio Domains & Featured Projects
 
