@@ -4,7 +4,7 @@
 
 Welcome to my hands-on cybersecurity lab and project portfolio. This repository documents defensive investigations, technical implementations, infrastructure audits, security automation, and governance analysis. Projects reference **NIST CSF 2.0, NIST SP 800-53, MITRE ATT&CK, CIS Benchmarks, ISO/IEC 27001, and COBIT 2019** where relevant.
 
-> **Responsible disclosure:** This portfolio is intended for public review. Labs use authorized training or isolated environments. Review screenshots, logs, IP addresses, hostnames, student identifiers, and credentials for sensitive information before publication.
+> **Responsible disclosure:** This portfolio is intended for public review. Labs use authorized training or isolated environments.
 
 ## 📂 Portfolio Domains & Featured Projects
 
@@ -51,7 +51,7 @@ I am seeking an **entry-level SOC Analyst, Security Analyst, or related cybersec
 
 ## 🔗 Connect
 
-- **LinkedIn:** Add your public profile URL
-- **TryHackMe / Hack The Box:** Add your public lab profile URL
+- **LinkedIn:** [Profile URL](https://www.linkedin.com/in/kingsleykwakye)
+- **TryHackMe / Hack The Box:** https://tryhackme.com/p/kingkwakye86 
 
 > **Navigation note:** Relative links use the folder names provided for this portfolio. Links to folders not yet created will become functional when their contents are published. Model performance figures and audit findings in individual READMEs reflect their documented lab scope, not guaranteed production outcomes.
